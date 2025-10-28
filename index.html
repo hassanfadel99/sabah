@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>جدول دوام التجمع</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1> تجمع شباب الشريعة – مديرية البصرة</h1>
+      <p class="subtitle">اختر اسمك لمعرفة أيام دوامك</p>
+      <p class="note">🕗 الدوام من الساعة 8 إلى 12 مساءً</p>
+    </header>
+
+    <div class="form-group">
+      <label for="nameSelect">👤 الاسم:</label>
+      <select id="nameSelect">
+        <option value="">-- اختر اسمك --</option>
+        <!-- الأسماء سيتم إدراجها هنا -->
+      </select>
+      <button onclick="showSchedule()">🔍 عرض الدوام</button>
+    </div>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
